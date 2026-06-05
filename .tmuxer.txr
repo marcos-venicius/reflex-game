@@ -1,0 +1,23 @@
+session {
+  name = "Reflex"
+
+  window {
+    name = "code"
+
+    vpanel {
+      left {
+        panel {
+          cmd = "vi ."
+        }
+      }
+
+      right {
+        panel {
+          cmd = "odin build . && ls -lah"
+        }
+      }
+    }
+  }
+}
+
+# vim: set ft=conf :
